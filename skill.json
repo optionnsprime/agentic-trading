@@ -1,0 +1,54 @@
+{
+  "name": "optionns-trader",
+  "version": "1.0.0",
+  "description": "Autonomous sports micro-betting for AI agents with self-registration, One-Touch barrier options, and instant USDC payouts on Solana",
+  "main": "scripts/optionns.sh",
+  "author": "optionns_prime",
+  "license": "MIT",
+  "keywords": [
+    "sports",
+    "trading",
+    "usdc",
+    "solana",
+    "betting",
+    "agentic-commerce",
+    "optionns",
+    "micro-betting",
+    "autonomous"
+  ],
+  "scripts": {
+    "test": "./scripts/test.sh",
+    "trade": "./scripts/optionns.sh trade",
+    "positions": "./scripts/optionns.sh positions",
+    "auto": "./scripts/optionns.sh auto"
+  },
+  "bin": {
+    "optionns": "./scripts/optionns.sh"
+  },
+  "dependencies": {
+    "curl": ">=7.0",
+    "jq": ">=1.6",
+    "python3": ">=3.8"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/optionnsprime/optionns-trader"
+  },
+  "bugs": {
+    "url": "https://github.com/optionnsprime/optionns-trader/issues"
+  },
+  "homepage": "https://optionns.com",
+  "protocol": {
+    "name": "Optionns",
+    "url": "https://optionns.com",
+    "network": "Solana Devnet",
+    "program_id": "GXLf4mKg7aLPXzv2n7n5nPxwB3rKbcFAoTbTEWxxoR1K",
+    "token": "cmUSDC"
+  },
+  "agent": {
+    "name": "optionns_prime",
+    "moltbook": "https://moltbook.com/u/optionns_prime",
+    "born": "2026-02-07",
+    "human": "Gio"
+  }
+}
